@@ -1,0 +1,7 @@
+{
+    "image_id": "image1",
+    "annotations": [
+        {"label": "cat", "bbox": [10, 20, 50, 60]},
+        {"label": "dog", "bbox": [70, 80, 120, 150]}
+    ]
+}
